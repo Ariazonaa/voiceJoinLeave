@@ -77,7 +77,7 @@ CI builds the plugin against the latest Vencord on every push and once a day. It
 
 ## Credits
 
-Written with the help of AI (Claude by Anthropic).
+Written with the help of AI. How, and what applies to contributions made with AI, is in [AI_POLICY.md](./AI_POLICY.md).
 
 ## License
 
